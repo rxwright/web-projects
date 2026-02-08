@@ -1,0 +1,5 @@
+ng new graph-search-app
+cd graph-search-app
+npm install primeng primeicons
+npm install @angular/animations
+ng serve
